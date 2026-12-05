@@ -42,7 +42,7 @@ provider "aws" {
 # emulator cannot disable it once enabled, so the provider resource cannot
 # round-trip (see the module call).
 module "security_baseline" {
-  source = "git::https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-Terraform-Library.git//modules/aws_security_baseline?ref=1.0.6"
+  source = "git::https://github.com/AstroLumina-Rise-n-Shine/AstroLumina-Terraform-Library.git//modules/aws_security_baseline?ref=2.0.0"
 
   name = "astrolumina-learning-security" # also prefixes the KMS alias
 
