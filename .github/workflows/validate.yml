@@ -9,7 +9,7 @@ name: CI
 
 # NOTE: no apply ever runs in CI — fmt and validate only.
 # NOTE: the validate job resolves lab module sources from the pinned
-# AstroLumina-Terraform-Library release tag (`1.0.5`), so this job requires
+# AstroLumina-Terraform-Library release tag (`1.0.6`), so this job requires
 # that tag and its modules to exist in the Library first. To validate
 # against a local Library checkout, use scripts/check-local.sh.
 
